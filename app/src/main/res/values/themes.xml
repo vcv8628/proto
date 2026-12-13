@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.AIAssistant" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.AIAssistant.Transparent" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
